@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Resturent App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media-query.css" />
+    <script
+      src="https://kit.fontawesome.com/3a7ed4d419.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!--Hearder Section-->
+    <nav>
+      <div class="navbar">
+        <div class="nav-logo">
+          <img src="./assets/TesteNest.png" alt="Logo" />
+        </div>
+        <div class="hamburger" id="hamburger">☰</div>
+        <ul class="home-anchor" id="homeAnchor">
+          <li>
+            <a href="#">Home<i class="fa-solid fa-angle-down"></i> </a>
+          </li>
+          <li><a href="">About Us</a></li>
+          <li>
+            <a href="">Shop<i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href="">Blog<i class="fa-solid fa-angle-down"></i></a>
+          </li>
+          <li>
+            <a href=""
+              >Pages<i class="fa-solid fa-angle-down"
+                ><span class="badge">0</span></i
+              ></a
+            >
+          </li>
+          <li><a href="">Contact</a></li>
+        </ul>
+
+        <div class="navbar-right">
+          <a href="#" title="Shopping cart"
+            ><i class="fa-solid fa-basket-shopping"></i
+          ></a>
+          <p>Contact Us</p>
+          <a href=""
+            ><img src="./assets/hamburger.png" alt="hamburger-icon"
+          /></a>
+        </div>
+      </div>
+    </nav>
+    <!-- Carousel card-->
+    <section>
+      <div class="carousel">
+        <div class="slides">
+          <div class="slide">
+            <!--Slide One -->
+            <div class="slide-one">
+              <div class="burger-text">
+                <h3>Fastest Delivery & Easy Pickup</h3>
+                <h1>Kings Burger</h1>
+                <p>
+                  Good food starts with good ingridients. We only <br />
+                  bring you the best.
+                </p>
+                <div class="rating">
+                  <button type="button" class="menu-btn">View Our Menu</button>
+                  <p>★★★★★</p>
+                  <h4>4.8</h4>
+                </div>
+              </div>
+
+              <div class="burger-image">
+                <div class="image-size">
+                  <img src="./assets/burger.png" alt="burger" />
+                </div>
+                <img
+                  class="discountimage"
+                  src="./assets/burgur-discount.png"
+                  alt="discount"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <!--Slide Two -->
+            <div class="slide-two">
+              <div class="slide-inner">
+                <div class="hero-left">
+                  <h2>Best Food for</h2>
+                  <h2 class="text-background">Best Restaurants</h2>
+                  <p>Arriving from Paris in 1986</p>
+                  <form action="">
+                    <input
+                      class="input-box"
+                      type="text"
+                      placeholder="No of Guest"
+                    />
+                    <div class="form-btn">
+                      <input type="text" placeholder="Date" />
+                      <input type="text" placeholder="TIme" />
+                    </div>
+                  </form>
+                  <button type="submit" class="menu-btn2">
+                    Reserve a Table
+                  </button>
+                </div>
+                <div class="hero-right">
+                  <div class="food-img1">
+                    <img src="./assets/food_img1.jpg" alt="food-item" />
+                  </div>
+                  <div class="delivery-main">
+                    <div class="delivery-box">
+                      <img src="./assets/delivery_van.png" alt="delivery_van" />
+                      <p>Free Delivery 7 Days a Week</p>
+                    </div>
+                    <div class="food-img2">
+                      <img src="./assets/food_img2.jpg" alt="food-item" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <!--Slide Three -->
+            <div class="slide-three">
+              <div class="slide3left">
+                <p>Starting at $24.00</p>
+                <h1>The best Food Collection 2024</h1>
+                <h4>Exclusive offer -35% off this week</h4>
+                <div>
+                  <button class="order-btn" type="submit">
+                    <img src="./assets/bike-icon.png" alt="icon" />
+                    Order Now
+                  </button>
+                </div>
+                <div class="email-btn">
+                  <input
+                    type="email"
+                    name=""
+                    id=""
+                    placeholder="Your emaill address"
+                  />
+                  <i class="fa-regular fa-paper-plane"></i>
+                  <button type="submit">Subscribe</button>
+                </div>
+              </div>
+              <div class="slide3right">
+                <img src="./assets/brush-stroke.png" alt="red brush stroke" />
+                <div class="discount-btn">
+                  <img src="./assets/burgur-discount.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <!--Slide Four -->
+            <div class="slide-four">
+              <div class="slide4-inner">
+                <h2>In the perfect space, fantastic food</h2>
+                <p>
+                  Fantastic food deserves a space that enhances its flavors,<br />
+                  where every detail is crafted to delight and inspire.
+                </p>
+                <div class="video-icon">
+                  <button>See Our Menus</button>
+                  <i class="fa-solid fa-play"></i>
+                  <h3>VIDEO</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Weekend Day-->
+    <section>
+      <div class="weekend-section">
+        <div class="weekend-head">
+          <h2>Weekend Deals</h2>
+          <p>Hurry up!!! Limited time offer</p>
+        </div>
+        <div class="weekend-calenders">
+          <div class="weekend-time">
+            <h3>02</h3>
+            <p>Days</p>
+          </div>
+          <div class="weekend-time">
+            <h3>16</h3>
+            <p>Housr</p>
+          </div>
+          <div class="weekend-time">
+            <h3>57</h3>
+            <p>Mins</p>
+          </div>
+          <div class="weekend-time">
+            <h3>55</h3>
+            <p>Secs</p>
+          </div>
+        </div>
+
+        <div class="weekend-deals-container">
+          <div class="weekend-left">
+            <img src="./assets/blueberry.png" alt="blueberry" />
+          </div>
+          <div class="weekend-middle">
+            <div class="middle-inner">
+              <h3>WEEKEN DEALS</h3>
+              <h2>Fresh Coconut</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscinelit. Maecenas
+                sed dui tempor eros porttitor.
+              </p>
+              <h4>$10.00</h4>
+              <div class="shop-now-btn">
+                <button>
+                  SHOP NOW <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+            <div class="middle-inner-image">
+              <img src="./assets/pasta-plate.png" alt="" />
+            </div>
+          </div>
+          <div class="weekend-right">
+            <div class="right-inner">
+              <h3>WEEKEN DEALS</h3>
+              <h2>Fresh Watermelon</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscingelit. Maecenas
+                sed dui tempor eros porttitor.
+              </p>
+              <h4>$19.00</h4>
+              <div class="shop-now-btn2">
+                <button>
+                  SHOP NOW <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Popular Food Item-->
+    <section>
+      <div class="popular-food">
+        <div class="food-heading">
+          <div>
+            <p>Crispy, Every Bite Taste</p>
+            <h1>Popular Food Items</h1>
+          </div>
+          <div class="food-arrow-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+        <div class="food-card">
+          <div class="food-card-inner">
+            <div class="food-image">
+              <img src="./assets/chiken.png" alt="Chiken" />
+            </div>
+
+            <h2>Chiken</h2>
+            <p>8 Products</p>
+          </div>
+          <div class="food-card-inner">
+            <div class="food-image">
+              <img src="./assets/pro-burger.png" alt="pro burger" />
+            </div>
+
+            <h2>Pro Burger</h2>
+            <p>3 Products</p>
+          </div>
+          <div class="food-card-inner">
+            <div class="food-image">
+              <img src="./assets/pro-pasta.png" alt="pro pasta" />
+            </div>
+            <h2>Pro Pasta</h2>
+            <p>3 Products</p>
+          </div>
+          <div class="food-card-inner">
+            <div class="food-image">
+              <img src="./assets/pro_pizza.png" alt="pro pizza" />
+            </div>
+            <h2>Pro Pizza</h2>
+            <p>3 Products</p>
+          </div>
+        </div>
+        <div class="popular-food-template">
+          <div class="burger-template">
+            <div class="burger-temp-left">
+              <p>CRISPY, EVERY BITE TASTE</p>
+              <h4>SUPER DELICIOUS</h4>
+              <div class="dics">
+                <img src="./assets/discount off.png" alt="off" />
+              </div>
+            </div>
+            <div class="burger-temp-right">
+              <img src="./assets/burger-icon.png" alt="burger icon" />
+              <img src="./assets/burger-plate.png" alt="burger plate" />
+            </div>
+          </div>
+          <div class="pizza-template">
+            <div class="pizza-imgone">
+              <img
+                src="./assets/delicious-pizza-logo.png"
+                alt="delicious pizz logo"
+              />
+            </div>
+            <div class="pizza-imgtwo">
+              <img src="./assets/today-best-deals.png" alt="today best deals" />
+              <img src="./assets/pizza.png" alt="pizza" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- We Guarantee -->
+    <section>
+      <div class="we-guarantee">
+        <div class="delivery-minutes">
+          <h3>We Guarantee</h3>
+          <h4>30 Minutes Delivery!</h4>
+          <p>
+            30-Minutes Delivery Guarantee! Botanica’s is the only food company
+            that guarantees your order will arrive within 30 minutes or we’ll
+            give you a free Regular.
+          </p>
+          <div class="contacts">
+            <div class="bike-png">
+              <img src="./assets/bike-png.png" alt="bike png" />
+            </div>
+            <div class="contact-us">
+              <p>Call Us Free :</p>
+              <h2>+1 234-567-890</h2>
+            </div>
+          </div>
+        </div>
+        <div class="delivery-boy-bike">
+          <img
+            src="./assets/delivery-boy--bike.png"
+            alt="Delivery bike and boy"
+          />
+        </div>
+        <div class="pickup-time">
+          <div class="pickup-box">
+            <h4>
+              Choose what you want <br />
+              select a pick up time
+            </h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam non
+              mi eu neque congue pellentesque ut non ligula. Duis dignissim
+              feugiat quam
+            </p>
+            <button>LEARN MORE<i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Best Selling -->
+    <section>
+      <div class="best-selling">
+        <div class="best-selling-heading">
+          <div class="heading">
+            <h1>BEST SELLING<span>OF</span></h1>
+            <button>VEGETABLE <i class="fa-solid fa-angle-down"></i></button>
+          </div>
+          <div class="best-selling-arrow">
+            <i class="fa-solid fa-arrow-left"></i>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+        <div class="best-selling-card">
+          <div class="best-selling-inner">
+            <!--Card 1-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-11%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card1.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Green Broccoli</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$8.00</h5>
+                    <h6>$9.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 2-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-17%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card2.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Purple Onion</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$10.00</h5>
+                    <h6>$12.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 3-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-8%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card3.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Chile Bell Pepper</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$18.00</h5>
+                    <h6>$20.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 4-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-21%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card4.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Green Cabbage</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$15.00</h5>
+                    <h6>$17.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="best-selling-inner">
+            <!--Card 5-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-12%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card5.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Roasted Corn</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$15.00</h5>
+                    <h6>$16.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 6-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-16%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card6.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Organic Asparagus</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$16.00</h5>
+                    <h6>$20.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 7-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>SOLD OUT</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card7.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Purple Onion</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$18.00</h5>
+                    <h6>$21.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+            <!--Card 8-->
+            <div class="selling-card">
+              <div class="card-image">
+                <div class="card-discount">
+                  <div class="card-discount-inner">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <p>-18%</p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <img src="./assets/card8.png" alt="" />
+              </div>
+
+              <div class="card-content">
+                <p>★★★★★</p>
+                <h3>Cherry Tomato</h3>
+                <div class="card-cart">
+                  <div class="card-price">
+                    <h5>$14.00</h5>
+                    <h6>$17.00</h6>
+                  </div>
+                  <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Popular Dishes scroll -->
+    <section>
+      <div class="marquee">
+        <div class="marquee-content">
+          <span>
+            Populer Dishes
+            <img src="./assets/buger-icon.png" alt="burger icon" />
+            Populer Dishes
+            <img src="./assets/pizza-slice.png" alt="pizza slice" />
+            Trending
+            <img src="./assets/buger-icon.png" alt="burger icon" />
+            Populer Dishes
+            <img src="./assets/buger-icon.png" alt="burger icon" />
+            Populer Dishes
+            <img src="./assets/pizza-slice.png" alt="pizza slice" />
+            Trending
+            <img src="./assets/buger-icon.png" alt="burger icon" />
+          </span>
+        </div>
+      </div>
+    </section>
+    <!-- News Letter -->
+    <section>
+      <div class="news-card">
+        <h5>NEWS & BLOG</h5>
+        <h1>Explore News & Blog</h1>
+        <div class="news-letter">
+          <div class="news-container">
+            <div class="news-image">
+              <img src="./assets/news-image1.jpg" alt="news" />
+            </div>
+            <div class="news-text">
+              <div class="news-date">
+                <h4>Fast Food</h4>
+                <p>29 Feb 2026</p>
+              </div>
+              <h3>
+                Culinary Chronicles Exploring Gastronomic Wonders At Foodking
+                Restaurant
+              </h3>
+            </div>
+          </div>
+          <div class="news-container">
+            <div class="news-image">
+              <img src="./assets/news-image2.jpg" alt="news" />
+            </div>
+            <div class="news-text">
+              <div class="news-date">
+                <h4>Health Care</h4>
+                <p>29 Feb 2026</p>
+              </div>
+              <h3>
+                Taste Sensations: Navigating The Epicurean Landscape Of
+                Restaurant Name
+              </h3>
+            </div>
+          </div>
+          <div class="news-container">
+            <div class="news-image">
+              <img src="./assets/news-image3.jpg" alt="news" />
+            </div>
+            <div class="news-text">
+              <div class="news-date">
+                <h4>Restaurants</h4>
+                <p>29 Feb 2026</p>
+              </div>
+              <h3>
+                Epicurean Insights Blogging Odyss Through Restaurant Name
+                Culinary Universe
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+      <div class="footer-main">
+        <div class="row">
+          <div class="col-one item1">
+            <img src="./assets/tastenest-logo2.png" alt="logo" />
+            <div class="opening-time">
+              <p>Tuesday – Saturday: 12:00pm – 23:00pm</p>
+              <h5>Closed on Sunday</h5>
+            </div>
+            <p>5 star rated on TripAdvisor</p>
+          </div>
+          <div class="col item2">
+            <h3>About</h3>
+            <ul>
+              <li>
+                <i class="fa-solid fa-angle-right"></i
+                ><a href="#">Fredoka One</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i
+                ><a href="#">Special Dish</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i
+                ><a href="#">Reservation</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col item3">
+            <h3>Menu</h3>
+            <ul>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Steaks</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Burgers</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Coctails</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Bar B Q</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-angle-right"></i><a href="#">Desserts</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col item4">
+            <h3>Newsletter</h3>
+            <p>Get recent news and updates.</p>
+            <input type="text" placeholder="Email Address" />
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--JavaScript -->
+
+    <script>
+      const slides = document.querySelector(".slides");
+      const totalSlides = document.querySelectorAll(".slide").length;
+
+      let currentIndex = 0;
+
+      function showSlide() {
+        slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+      }
+      console.log(currentIndex);
+
+      setInterval(() => {
+        currentIndex++;
+
+        if (currentIndex >= totalSlides) {
+          currentIndex = 0;
+        }
+
+        showSlide();
+      }, 6000);
+      console.log(totalSlides);
+
+      const hamburger = document.getElementById("hamburger");
+      const homeAnchor = document.getElementById("homeAnchor");
+
+      // Open & Close Menu
+      hamburger.addEventListener("click", () => {
+        homeAnchor.classList.toggle("active");
+
+        // Change icon
+        if (homeAnchor.classList.contains("active")) {
+          hamburger.innerHTML = "✖";
+        } else {
+          hamburger.innerHTML = "☰";
+        }
+      });
+
+      // Close menu when clicking any menu item
+      const navItems = document.querySelectorAll(".home-anchor");
+
+      navItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          homeAnchor.classList.remove("active");
+          hamburger.innerHTML = "☰";
+        });
+      });
+    </script>
+  </body>
+</html>

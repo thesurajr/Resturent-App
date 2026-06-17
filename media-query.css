@@ -1,0 +1,1540 @@
+@media (max-width: 425px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+
+  .navbar {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .nav-logo img {
+    width: 80%;
+    margin: auto;
+  }
+
+  .hamburger {
+    display: block;
+    font-size: 28px;
+    margin: 0 auto;
+  }
+
+  .navbar-right {
+    display: none;
+  }
+
+  .navbar ul {
+    display: none;
+  }
+.badge {
+    display: none;
+  }
+  .home-anchor.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    padding: 0 40px;
+    height: max-content;
+    border: 2px solid red;
+    position: absolute;
+    top: 210px;
+    right: 10px;
+    z-index: 1;
+  }
+
+  .slide-one {
+    background-image: url('./assets/carousel1.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .burger-text {
+    display: none;
+
+  }
+
+  .burger-image {
+    display: none;
+  }
+
+  .slide-two {
+
+    background-image: url('./assets/carousel2.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide-inner {
+    display: none;
+  }
+
+  .slide-three {
+
+    background-image: url('./assets/carousel3.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide3left {
+    display: none;
+  }
+
+  .slide3right {
+    display: none;
+  }
+
+  .slide-four {
+    background-image: url('./assets/carousel4.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide4-inner {
+    display: none;
+  }
+
+  .video-icon {
+    display: none;
+  }
+
+  .weekend-section {
+    display: block;
+    margin: auto;
+    align-items: center;
+    width: 100vw;
+  }
+
+  .weekend-head {
+    margin: auto;
+    align-items: center;
+    width: 100%;
+  }
+
+  .weekend-head h2 {
+    font-size: 22px;
+    padding-left: 20px;
+  }
+
+  .weekend-head p {
+    font-size: 9px;
+    font-weight: 200;
+    margin-bottom: 20px;
+    padding-left: 20px;
+  }
+
+  .weekend-deals-container {
+    display: block;
+    margin: auto;
+    position: relative;
+  }
+
+  .weekend-left {
+    display: block;
+    border-radius: 000px 000px 1000px 1000px;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 20px;
+
+  }
+
+  .weekend-left img {
+    display: block;
+    height: auto;
+    width: 60%;
+    object-fit: contain;
+    margin: auto;
+    align-items: center;
+    padding: 10px;
+
+  }
+
+  .weekend-middle {
+    display: block;
+    padding: 0;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 20px;
+    align-items: center;
+
+  }
+
+  .middle-inner-image {
+    margin: auto;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .middle-inner-image img {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+  }
+
+  .middle-inner {
+    margin: auto;
+    align-items: center;
+    padding-left: 30px;
+    width: 200px;
+  }
+
+  .middle-inner h3 {
+    font-size: 12px;
+    padding-top: 70px;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner h2 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner p {
+    font-size: 8px;
+    word-wrap: break-word;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner h4 {
+    font-size: 11px;
+  }
+
+  .shop-now-btn button {
+    padding: 2px 4px;
+    font-size: 8px;
+    font-weight: 300;
+    gap: 2px;
+  }
+
+  .shop-now-btn .fa-solid {
+    padding: 4px 8px;
+  }
+
+  .weekend-right {
+    display: block;
+    border-radius: 1000px 1000px 000px 000px;
+    padding: 0;
+    width: 100%;
+    height: auto;
+    margin: auto;
+  }
+
+  .right-inner {
+
+    margin: auto;
+    align-items: center;
+    padding-left: 30px;
+    width: 200px;
+  }
+
+  .weekend-right h3 {
+    font-size: 12px;
+    padding-top: 70px;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right h2 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right p {
+    font-size: 8px;
+    word-wrap: break-word;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right h4 {
+    font-size: 11px;
+  }
+
+  .shop-now-btn2 button {
+    padding: 2px 4px;
+    font-size: 8px;
+    font-weight: 300;
+    gap: 2px;
+    margin-bottom: 20px;
+  }
+
+  .shop-now-btn2 .fa-solid {
+    padding: 4px 8px;
+  }
+
+  .popular-food {
+    width: 100%;
+    display: block;
+  }
+
+  .food-heading {
+    margin: 0;
+    width: 100%;
+  }
+
+  .food-heading p {
+    font-size: 10px;
+    padding-left: 10px;
+  }
+
+  .food-heading h1 {
+    font-size: 14px;
+    padding-left: 10px;
+  }
+
+  .food-arrow-btn {
+    gap: 3px;
+  }
+
+  .food-arrow-btn i {
+    padding: 9px 16px;
+    margin: auto;
+  }
+
+  .food-card {
+    display: block;
+    width: 100%;
+  }
+
+  .food-card-inner {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .popular-food-template {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .burger-template {
+    width: 100%;
+    height: auto;
+  }
+
+  .burger-temp-left p {
+    font-size: 6px;
+  }
+
+  .burger-temp-left h4 {
+    font-size: 24px;
+  }
+
+  .dics img {
+    width: 60%;
+    height: 80%;
+  }
+
+  .burger-temp-right img {
+    height: 80%;
+    width: 80%;
+    padding-right: 20px;
+  }
+
+  .pizza-template {
+    display: none;
+  }
+
+  .we-guarantee {
+    display: block;
+  }
+
+  .delivery-minutes {
+    display: block;
+    padding-left: 10px;
+  }
+
+  .delivery-minutes h3 {
+    font-size: 24px;
+    font-family: "Dancing Script", cursive;
+  }
+
+  .delivery-minutes h4 {
+    font-size: 10px;
+  }
+
+  .delivery-minutes p {
+    width: 80%;
+    font-size: 12px;
+    word-spacing: 7px;
+  }
+
+  .contacts {
+    gap: 0px;
+  }
+
+  .contacts img {
+    height: 80%;
+    width: 80%;
+  }
+
+  .contact-us {
+    display: block;
+    width: 100%;
+  }
+
+  .contact-us p {
+    font-size: 8px;
+  }
+
+  .contact-us h2 {
+    font-size: 10px;
+  }
+
+  .delivery-boy-bike {
+    display: block;
+    width: 100%;
+    margin: auto;
+  }
+
+  .delivery-boy-bike img {
+    width: 80%;
+    margin: auto;
+    padding-left: 20px;
+  }
+
+  .pickup-box {
+    display: block;
+    text-align: left;
+    padding-left: 10px;
+    padding-right: 0px;
+    width: 100%;
+  }
+
+  .pickup-box h4 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 15px;
+
+  }
+
+  .pickup-box p {
+    font-size: 13px;
+    width: 80%;
+  }
+
+  .pickup-box button {
+    font-size: 10px;
+    padding: 4px 8px;
+    gap: 2px;
+  }
+
+  .best-selling {
+    display: block;
+    width: 100%;
+  }
+
+  .best-selling-heading {
+    width: 100%;
+  }
+
+  .heading {
+    gap: 10px;
+  }
+
+  .heading h1 {
+    font-size: 10px;
+    gap: 0px;
+    padding-left: 10px;
+
+  }
+
+  .heading h1 span {
+    font-size: 8px;
+    font-weight: 500;
+
+  }
+
+  .heading button {
+    font-size: 10px;
+    padding: 1px 1px 1px 10px;
+    gap: 5px;
+  }
+
+  .heading button .fa-solid {
+    font-size: 20px;
+    padding: 2px 10px;
+  }
+
+  .best-selling-arrow {
+    gap: 10px;
+  }
+
+  .best-selling-arrow i {
+    padding: 8px 16px;
+    margin-right: 10px;
+  }
+
+  .best-selling-card {
+    width: 80%;
+  }
+
+  .best-selling-inner {
+    display: block;
+    width: 100%;
+    margin: auto;
+
+  }
+
+  .selling-card {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .card-image img {
+    width: auto;
+    height: 100%;
+  }
+
+  .card-discount .fa-heart {
+    position: relative;
+    top: 10px;
+    left: 10px;
+  }
+
+  .news-card {
+    margin: auto;
+    width: 100%;
+  }
+
+  .news-card h1 {
+    font-size: medium;
+  }
+
+  .news-letter {
+    display: block;
+    width: 80%;
+
+  }
+
+  .news-container {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .footer-main {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+  }
+  .col {
+    gap: 10px;
+  }
+
+  .item2 {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .item3 {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .item1 {
+    grid-column: 1 / 3;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    padding: 0px;
+  }
+
+  .item4 {
+    grid-column: 1 / 3;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .item4 input {
+    width: 80%;
+  }
+
+  .item4 button {
+    margin-bottom: 100px;
+  }
+
+  .col button::before {
+    display: none;
+  }
+
+  .col-one {
+    padding-bottom: 10px;
+    border-radius:15px ;
+  }
+  .opening-time p {
+    font-size: 14px;
+
+  }
+  .opening-time h5 {
+    font-size: 14px;
+
+  }
+  .col-one p {
+    font-size: 14px;
+  }
+
+
+
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    margin: 0 20px;
+    position: relative;
+  }
+
+  .nav-logo img {
+    width: 70%;
+    margin: auto;
+  }
+
+  .navbar ul li a {
+    font-size: 13px;
+  }
+
+  .navbar-right p {
+    padding: 8px 20px;
+    font-size: small;
+  }
+
+  .navbar-right img {
+    width: 22px;
+    height: 14px;
+  }
+  .badge {
+    display: none;
+  }
+
+  .slide {
+    min-width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+  }
+
+  .slide-one {
+    background-image: url('./assets/carousel1.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .burger-text {
+    display: none;
+
+  }
+
+  .burger-image {
+    display: none;
+  }
+
+  .slide-two {
+
+    background-image: url('./assets/carousel2.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide-inner {
+    display: none;
+  }
+
+  .slide-three {
+
+    background-image: url('./assets/carousel3.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide3left {
+    display: none;
+  }
+
+  .slide3right {
+    display: none;
+  }
+
+  .slide-four {
+    background-image: url('./assets/carousel4.png');
+    background-size: cover;
+    background-size: 425px 220px;
+    width: 425px;
+    height: 220px;
+  }
+
+  .slide4-inner {
+    display: none;
+  }
+
+  .video-icon {
+    display: none;
+  }
+  .weekend-calenders {
+    display: none;
+  }
+
+
+
+
+  .weekend-left {
+    flex-basis: 30%;
+    height: 320px;
+
+  }
+
+  .weekend-left img {
+    height: 90%;
+    width: 90%;
+    padding: 0;
+    object-fit: fill;
+  }
+
+  .weekend-middle {
+    display: flex;
+    flex-basis: 60%;
+    padding: 0;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+  }
+
+  .middle-inner {
+    padding-left: 40px;
+  }
+
+  .middle-inner h3 {
+    font-size: 12px;
+  }
+
+  .middle-inner p {
+    font-size: 12px;
+  }
+
+  .middle-inner h2 {
+    font-size: 14px;
+  }
+
+  .middle-inner h4 {
+    font-size: 10px;
+  }
+
+  .shop-now-btn button {
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 300;
+    gap: 5px;
+  }
+
+  .middle-inner-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0px;
+  }
+
+  .middle-inner-image img {
+    height: 40%;
+    width: 100%;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .weekend-right {
+    flex-basis: 30%;
+    height: 300px;
+    padding: 85px 0 40px 80px;
+  }
+
+  .weekend-right h3 {
+    font-size: 12px;
+  }
+
+  .weekend-right h2 {
+    font-size: 14px;
+  }
+
+  .weekend-right h4 {
+    font-size: 10px;
+  }
+
+  .shop-now-btn2 button {
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 300;
+    gap: 5px;
+  }
+.food-heading {
+  width: 90%;
+}
+.food-heading h1{
+  font-size: 24px;
+}
+  .food-card-inner {
+    width: auto;
+    height: auto;
+    gap: 2px;
+  }
+
+  .food-image img {
+    display: block;
+    margin: auto;
+    width: 70%;
+    height: auto;
+  }
+
+  .popular-food-template {
+    display: none;
+  }
+
+  .delivery-minutes {
+    padding-left: 60px;
+  }
+
+  .contact-us p {
+    font-size: 12px;
+  }
+
+  .contact-us h2 {
+    font-size: 14px;
+  }
+
+  .contacts img {
+    width: 80%;
+    height: 80%;
+  }
+
+  .delivery-boy-bike img {
+    width: 80%;
+    height: 80%;
+  }
+
+  .pickup-box {
+    padding-right: 60px;
+  }
+
+  .pickup-box button {
+    padding: 4px 8px;
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .pickup-box button i {
+    font-size: 16px;
+    padding: 2px 8px;
+  }
+
+  .best-selling-heading {
+    width: 90%;
+  }
+
+  .heading {
+    gap: 25px;
+  }
+
+  .heading h1 {
+    font-size: 18px;
+  }
+
+  .heading h1 span {
+    font-size: 14px;
+  }
+
+  .heading button {
+    font-size: 12px;
+    padding: 4px 8px;
+    gap: 5px;
+  }
+
+  .heading button .fa-solid {
+    font-size: 20px;
+    padding: 2px 10px;
+  }
+
+  .best-selling-arrow {
+    gap: 15px;
+  }
+
+  .best-selling-arrow i {
+    padding: 8px 16px;
+    margin-right: 15px;
+  }
+
+  .best-selling-card {
+    width: 90%;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .best-selling-inner {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+  }
+
+  .selling-card {
+    margin: 20px 0;
+  }
+
+  .card-image img {
+    width: 100%;
+    height: 95%;
+  }
+
+  .marquee-content {
+    padding: 20px 20px;
+  }
+
+
+  .news-card h1 {
+    font-size: 24px;
+  }
+
+  .news-letter {
+    width: 90%;
+    margin: 20px 0;
+  }
+
+  .footer-main {
+    margin: auto;
+  }
+
+  .row {
+    margin: 0px;
+    width: 90%;
+  }
+
+  .col:nth-child(2),
+  .col:nth-child(3) {
+    flex-basis: 20%;
+  }
+
+  .col button::before {
+    display: none;
+  }
+
+
+
+}
+
+@media (min-width: 425px) and (max-width: 767px) {
+
+  nav {
+    margin: 0;
+    padding: 20px 0;
+    position: relative;
+    width: 100%
+  }
+
+  .nav-logo {
+    width: 60px;
+    height: 33px;
+  }
+
+  .nav-logo img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .navbar ul {
+    gap: 20px;
+  }
+
+  .navbar ul li a {
+    font-size: 15px;
+  }
+
+  .navbar-right {
+    display: none;
+  }
+
+  .navbar ul li a i {
+    display: none;
+  }
+
+  .badge {
+    display: none;
+  }
+
+  .slide-one {
+    background-image: url('./assets/carousel1.png');
+    background-size: cover;
+    background-size: 100vw 320px;
+    width: 100vw;
+    height: 320px;
+  }
+
+  .burger-text {
+    display: none;
+
+  }
+
+  .burger-image {
+    display: none;
+  }
+
+  .slide-two {
+
+    background-image: url('./assets/carousel2.png');
+    background-size: cover;
+    background-size: 100vw 320px;
+    width: 100vw;
+    height: 320px;
+  }
+
+  .slide-inner {
+    display: none;
+  }
+
+  .slide-three {
+
+    background-image: url('./assets/carousel3.png');
+    background-size: cover;
+    background-size: 100vw 320px;
+    width: 100vw;
+    height: 320px;
+  }
+
+  .slide3left {
+    display: none;
+  }
+
+  .slide3right {
+    display: none;
+  }
+
+  .slide-four {
+    background-image: url('./assets/carousel4.png');
+    background-size: cover;
+    background-size: 100vw 320px;
+    width: 100vw;
+    height: 320px;
+  }
+
+  .slide4-inner {
+    display: none;
+  }
+
+  .video-icon {
+    display: none;
+  }
+
+  .weekend-section {
+    display: block;
+    margin: auto;
+    align-items: center;
+    width: 100vw;
+  }
+
+  .weekend-head {
+    margin: auto;
+    align-items: center;
+    width: 100%;
+  }
+
+  .weekend-head h2 {
+    font-size: 22px;
+    padding-left: 20px;
+  }
+
+  .weekend-head p {
+    font-size: 9px;
+    font-weight: 200;
+    margin-bottom: 20px;
+    padding-left: 20px;
+  }
+
+  .weekend-calenders {
+    display: none;
+  }
+
+  .weekend-deals-container {
+    display: block;
+    margin: auto;
+    position: relative;
+  }
+
+  .weekend-left {
+    display: block;
+    border-radius: 000px 000px 1000px 1000px;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 20px;
+
+  }
+
+  .weekend-left img {
+    display: block;
+    height: auto;
+    width: 60%;
+    object-fit: contain;
+    margin: auto;
+    align-items: center;
+    padding: 10px;
+
+  }
+
+  .weekend-middle {
+    display: block;
+    padding: 0;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 20px;
+    align-items: center;
+
+  }
+
+  .middle-inner-image {
+    margin: auto;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .middle-inner-image img {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+  }
+
+  .middle-inner {
+    margin: auto;
+    align-items: center;
+    padding-left: 30px;
+    width: 200px;
+  }
+
+  .middle-inner h3 {
+    font-size: 12px;
+    padding-top: 70px;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner h2 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner p {
+    font-size: 8px;
+    word-wrap: break-word;
+    margin-bottom: 8px;
+  }
+
+  .middle-inner h4 {
+    font-size: 11px;
+  }
+
+  .shop-now-btn button {
+    padding: 2px 4px;
+    font-size: 8px;
+    font-weight: 300;
+    gap: 2px;
+  }
+
+  .shop-now-btn .fa-solid {
+    padding: 4px 8px;
+  }
+
+  .weekend-right {
+    display: block;
+    border-radius: 1000px 1000px 000px 000px;
+    padding: 0;
+    width: 100%;
+    height: auto;
+    margin: auto;
+  }
+
+  .right-inner {
+
+    margin: auto;
+    align-items: center;
+    padding-left: 30px;
+    width: 200px;
+  }
+
+  .weekend-right h3 {
+    font-size: 12px;
+    padding-top: 70px;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right h2 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right p {
+    font-size: 8px;
+    word-wrap: break-word;
+    margin-bottom: 8px;
+  }
+
+  .weekend-right h4 {
+    font-size: 11px;
+  }
+
+  .shop-now-btn2 button {
+    padding: 2px 4px;
+    font-size: 8px;
+    font-weight: 300;
+    gap: 2px;
+    margin-bottom: 20px;
+  }
+
+  .shop-now-btn2 .fa-solid {
+    padding: 4px 8px;
+  }
+
+  .popular-food {
+    width: 100%;
+    display: block;
+  }
+
+  .food-heading {
+    margin: 0;
+    width: 100%;
+  }
+
+  .food-heading p {
+    font-size: 10px;
+    padding-left: 10px;
+  }
+
+  .food-heading h1 {
+    font-size: 14px;
+    padding-left: 10px;
+  }
+
+  .food-arrow-btn {
+    gap: 3px;
+  }
+
+  .food-arrow-btn i {
+    padding: 9px 16px;
+    margin: auto;
+  }
+
+  .food-card {
+    display: block;
+    width: 100%;
+  }
+
+  .food-card-inner {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .popular-food-template {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .burger-template {
+    display: none;
+  }
+
+  .burger-temp-left p {
+    font-size: 6px;
+  }
+
+  .burger-temp-left h4 {
+    font-size: 24px;
+  }
+
+  .dics img {
+    width: 60%;
+    height: 80%;
+  }
+
+  .burger-temp-right img {
+    height: 80%;
+    width: 80%;
+    padding-right: 20px;
+  }
+
+  .pizza-template {
+    display: none;
+  }
+
+  .we-guarantee {
+    display: block;
+  }
+
+  .delivery-minutes {
+    display: block;
+    padding-left: 80px;
+  }
+
+  .delivery-minutes h3 {
+    font-size: 34px;
+    font-family: "Dancing Script", cursive;
+  }
+
+  .delivery-minutes h4 {
+    font-size: 18px;
+  }
+
+  .delivery-minutes p {
+    width: 80%;
+    font-size: 18px;
+    word-spacing: 7px;
+  }
+
+  .contacts {
+    gap: 0px;
+  }
+
+  .contacts img {
+    height: 100%;
+    width: 100%;
+  }
+
+  .contact-us {
+    display: block;
+    width: 100%;
+  }
+
+  .contact-us p {
+    font-size: 14px;
+  }
+
+  .contact-us h2 {
+    font-size: 14px;
+  }
+
+  .delivery-boy-bike {
+    display: block;
+    width: 100%;
+    margin: auto;
+  }
+
+  .delivery-boy-bike img {
+    width: 50%;
+    margin: auto;
+    padding-left: 200px;
+  }
+
+  .pickup-box {
+    display: block;
+    text-align: left;
+    padding-left: 80px;
+    padding-right: 0px;
+    width: 100%;
+  }
+
+  .pickup-box h4 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 15px;
+
+  }
+
+  .pickup-box p {
+    font-size: 18px;
+    width: 80%;
+  }
+
+  .pickup-box button {
+    font-size: 10px;
+    padding: 4px 8px;
+    gap: 2px;
+    margin-right: 30px;
+  }
+
+  .best-selling {
+    display: block;
+    width: 80%;
+    margin: auto;
+  }
+
+  .best-selling-heading {
+    width: 100%;
+  }
+
+  .heading {
+    gap: 15px;
+  }
+
+  .heading h1 {
+    font-size: 15px;
+    gap: 0px;
+    padding-left: 10px;
+
+  }
+
+  .heading h1 span {
+    font-size: 12px;
+    font-weight: 500;
+    margin-left: 5px;
+
+  }
+
+  .heading button {
+    font-size: 12px;
+    padding: 1px 1px 1px 10px;
+    gap: 5px;
+  }
+
+  .heading button .fa-solid {
+    font-size: 24px;
+    padding: 2px 10px;
+  }
+
+  .best-selling-arrow {
+    gap: 15px;
+  }
+
+  .best-selling-arrow i {
+    padding: 10px 18px;
+    margin-right: 10px;
+  }
+
+  .card-discount .fa-heart {
+    position: relative;
+    top: 10px;
+    left: 10px;
+  }
+
+  .news-card {
+    margin: auto;
+    width: 100%;
+  }
+
+  .news-card h1 {
+    font-size: large;
+  }
+
+  .news-letter {
+    display: block;
+    width: 60%;
+
+  }
+
+  .news-image img {
+    width: 140%;
+    height: auto;
+    object-fit: fill;
+  }
+
+  .news-container {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .footer-main {
+    width: 100%;
+    margin: 0px;
+    padding: 10px;
+  }
+
+  .row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+  }
+
+  .col {
+    gap: 30px;
+  }
+
+  .item2 {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .item3 {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .item1 {
+    grid-column: 1 / 3;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+  }
+
+  .item4 {
+    grid-column: 1 / 3;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .item4 input {
+    width: 80%;
+  }
+
+  .item4 button {
+    margin-bottom: 100px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+}
